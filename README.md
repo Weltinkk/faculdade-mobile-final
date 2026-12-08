@@ -35,10 +35,10 @@ Nenhuma. O app não usa chave de API, senha, `secrets.properties` nem `.env`. Me
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/Weltinkk/faculdade-mobile-parcial.git
+   git clone https://github.com/Weltinkk/faculdade-mobile-final.git
    ```
    A versão final fica na branch padrão, `master`, então não é preciso trocar de branch. Se a primeira tela do app for uma lista sem campo de busca e sem os filtros por grupo muscular, o projeto está na versão da parcial (XML); veja a tabela "Se algo der errado".
-2. No Android Studio, use File > Open e escolha a pasta `faculdade-mobile-parcial`. Se aparecer a pergunta "Trust and Open Project?", escolha Trust Project.
+2. No Android Studio, use File > Open e escolha a pasta `faculdade-mobile-final`. Se aparecer a pergunta "Trust and Open Project?", escolha Trust Project.
 3. Espere o Gradle sync terminar. Na primeira vez ele baixa tudo e pode levar alguns minutos. O andamento aparece na barra inferior.
 4. Na barra superior, escolha um emulador ou aparelho. Para criar um emulador: Tools > Device Manager > Create Virtual Device, escolha um telefone e uma imagem do sistema com API 24 ou mais recente.
 5. Confira se a configuração de execução selecionada é `app` e clique em Run (o triângulo verde) ou use Shift+F10 (Ctrl+R no macOS).
