@@ -1,14 +1,49 @@
 <resources>
     <string name="app_name">Mobile Parcial</string>
+
+    <!-- Títulos -->
+    <string name="titulo_lista">Meu treino</string>
     <string name="titulo_detalhe">Detalhe do exercício</string>
-    <string name="peso_corporal">Peso corporal</string>
-    <string name="carga_kg">%1$s kg</string>
+    <string name="titulo_resumo">Resumo do treino</string>
+
+    <!-- Estados -->
+    <string name="carregando">Carregando…</string>
+    <string name="tentar_novamente">Tentar novamente</string>
+    <string name="erro_carregar_exercicios">Não foi possível carregar os exercícios.</string>
+    <string name="erro_exercicio_nao_encontrado">Exercício não encontrado.</string>
+    <string name="lista_vazia">Nenhum exercício encontrado.</string>
+    <string name="resumo_vazio">Você ainda não concluiu nenhuma série.</string>
+
+    <!-- Lista -->
+    <string name="buscar_exercicio">Buscar exercício</string>
+    <string name="todos_grupos">Todos</string>
+    <string name="simular_erro">Simular erro</string>
+    <string name="recarregar">Recarregar</string>
+    <string name="ver_resumo">Ver resumo do treino</string>
     <string name="resumo_exercicio">%1$dx%2$d · %3$s</string>
+    <string name="progresso_series">%1$d/%2$d</string>
+    <string name="concluido">Concluído</string>
+
+    <!-- Detalhe -->
+    <string name="voltar">Voltar</string>
+    <string name="peso_corporal">Peso corporal</string>
     <string name="rotulo_series">Séries</string>
     <string name="rotulo_repeticoes">Repetições</string>
     <string name="rotulo_carga">Carga</string>
-    <string name="progresso_series">%1$d/%2$d</string>
+    <string name="rotulo_descanso">Descanso</string>
+    <string name="descanso_seg">%1$d s</string>
+    <string name="sem_valor">—</string>
     <string name="concluir_serie">Concluir série</string>
     <string name="exercicio_concluido">Exercício concluído</string>
-    <string name="erro_exercicio_nao_encontrado">Exercício não encontrado.</string>
+
+    <!-- Resumo -->
+    <string name="progresso_treino">%1$d de %2$d séries</string>
+    <string name="percentual">%1$d%%</string>
+    <string name="exercicios_concluidos">%1$d de %2$d exercícios concluídos</string>
+    <string name="finalizar_treino">Finalizar treino</string>
+    <string name="voltar_para_lista">Voltar para a lista</string>
+    <string name="confirmar_finalizar_titulo">Finalizar treino?</string>
+    <string name="confirmar_finalizar_mensagem">O progresso de todas as séries será zerado.</string>
+    <string name="confirmar">Finalizar</string>
+    <string name="cancelar">Cancelar</string>
 </resources>

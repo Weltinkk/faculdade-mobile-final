@@ -13,3 +13,8 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Credenciais locais (nunca versionar)
+secrets.properties
+*.keystore
+*.jks

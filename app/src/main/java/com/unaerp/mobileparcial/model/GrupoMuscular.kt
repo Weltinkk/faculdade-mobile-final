@@ -1,12 +1,13 @@
 package com.unaerp.mobileparcial.model
 
-import androidx.annotation.ColorRes
-import com.unaerp.mobileparcial.R
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
 
-enum class GrupoMuscular(val rotulo: String, @param:ColorRes val corRes: Int) {
-    PEITO("Peito", R.color.grupo_peito),
-    COSTAS("Costas", R.color.grupo_costas),
-    PERNAS("Pernas", R.color.grupo_pernas),
-    OMBROS("Ombros", R.color.grupo_ombros),
-    ABDOMEN("Abdômen", R.color.grupo_abdomen)
+@Serializable
+enum class GrupoMuscular(val rotulo: String) {
+    @SerialName("peito") PEITO("Peito"),
+    @SerialName("costas") COSTAS("Costas"),
+    @SerialName("pernas") PERNAS("Pernas"),
+    @SerialName("ombros") OMBROS("Ombros"),
+    @SerialName("abdomen") ABDOMEN("Abdômen")
 }
